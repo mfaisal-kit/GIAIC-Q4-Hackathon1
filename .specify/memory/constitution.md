@@ -1,55 +1,76 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: None -> 0.0.1
+List of modified principles:
+- [PRINCIPLE_1_NAME] -> Hands-on Learning First
+- [PRINCIPLE_2_NAME] -> Clarity and Accessibility
+- [PRINCIPLE_3_NAME] -> Modern and Relevant Technology
+- [PRINCIPLE_4_NAME] -> Foundation in Fundamentals
+- [PRINCIPLE_5_NAME] -> Iterative Development & Feedback
+Added sections: Vision, Success Criteria, Constraints, Stakeholders, Brand Voice
+Removed sections: [PRINCIPLE_6_NAME], [PRINCIPLE__DESCRIPTION]
+Templates requiring updates:
+- .specify/templates/plan-template.md ⚠ pending
+- .specify/templates/spec-template.md ⚠ pending
+- .specify/templates/tasks-template.md ⚠ pending
+- .specify/templates/commands/*.md ⚠ pending
+- README.md ⚠ pending
+- docs/quickstart.md ⚠ pending
+Follow-up TODOs: None
+-->
+# Physical AI and Humanoid Robotics Textbook Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Hands-on Learning First
+The textbook prioritizes practical, hands-on exercises and projects. Concepts are reinforced through coding, simulation, and real-world application, ensuring readers can immediately apply what they learn.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clarity and Accessibility
+Content is written in a clear, concise, and accessible manner, suitable for beginners while providing depth for intermediate learners. Complex topics are broken down with illustrative examples and simplified explanations.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Modern and Relevant Technology
+The textbook utilizes Docusaurus for documentation, ensuring a modern, interactive, and easy-to-navigate learning experience. Content is regularly updated to reflect the latest advancements in Physical AI and Humanoid Robotics.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Foundation in Fundamentals
+A strong emphasis is placed on foundational knowledge in AI, robotics, and relevant mathematical concepts. This ensures readers build a robust understanding before tackling advanced topics.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Iterative Development & Feedback
+The content will be developed iteratively, incorporating feedback from learners and experts to continuously improve clarity, accuracy, and relevance.
 
-### [PRINCIPLE_6_NAME]
+## Vision
 
+To empower a new generation of engineers, researchers, and enthusiasts with the knowledge and practical skills to design, build, and interact with physical AI and humanoid robots, fostering innovation and responsible development in the field.
 
-[PRINCIPLE__DESCRIPTION]
+## Success Criteria
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+- High learner engagement and retention rates.
+- Positive feedback from target audience regarding clarity and practical utility.
+- Successful completion of hands-on projects by learners.
+- A thriving community around the textbook for support and collaboration.
+- Timely updates and maintenance of content.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Constraints
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+- Content must remain accessible to beginners while offering depth for intermediate learners, avoiding overwhelming complexity.
+- Reliance on Docusaurus for documentation platform, adhering to its capabilities and limitations.
+- Budget and resource limitations for developing, maintaining, and updating hands-on learning environments or physical robot interactions.
+- Ethical considerations in AI and robotics must be integrated throughout the content.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Stakeholders
+
+- Authors/Contributors: Responsible for content creation and quality.
+- Learners: The primary audience, whose learning outcomes are the ultimate measure of success.
+- Reviewers/Subject Matter Experts: Provide feedback on technical accuracy and pedagogical effectiveness.
+- Publisher/Platform Maintainers (Docusaurus): Responsible for the delivery and accessibility of the textbook.
+
+## Brand Voice
+
+- Empowering: Inspiring readers to explore and innovate.
+- Authoritative yet Approachable: Providing accurate information in an easy-to-understand manner.
+- Practical: Emphasizing real-world applications and hands-on experience.
+- Forward-thinking: Highlighting the future potential and ethical considerations of Physical AI and Humanoid Robotics.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This Constitution supersedes all other practices. Amendments require thorough documentation, approval by core stakeholders, and a clear migration plan for any affected processes or artifacts. All Pull Requests and code reviews must explicitly verify compliance with these principles. Unjustified complexity will be challenged. The `CLAUDE.md` file serves as the primary guidance for runtime development.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 0.0.1 | **Ratified**: 2025-12-06 | **Last Amended**: 2025-12-06
